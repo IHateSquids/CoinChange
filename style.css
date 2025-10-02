@@ -1,0 +1,162 @@
+ body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+    
+    #t {
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+    
+    .container {
+      max-width: 1200px;
+    }
+    
+    .card {
+      border: none;
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    }
+    
+    .lead {
+      font-size: 1.25rem;
+      font-weight: bold;
+    }
+    
+    .table-responsive {
+      max-height: 400px;
+      overflow-y: auto;
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    
+    th, td {
+      padding: 10px;
+      text-align: center;
+      border: 1px solid #ddd;
+    }
+    
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .coin-picking-container {
+      padding: 20px;
+      border: 2px solid #ddd;
+      background-color: #f7f7f7;
+      margin-top: 20px;
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    .coin {
+      display: inline-block;
+      background-color: #ffeb3b;
+      padding: 15px;
+      margin: 5px;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 50%;
+      min-width: 50px;
+      min-height: 50px;
+      line-height: 20px;
+      transition: all 0.3s ease;
+      border: 3px solid #fbc02d;
+    }
+
+    .coin.highlight-coin {
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        background-color: #ffeb3b;
+      }
+      50% {
+        transform: scale(1.2);
+        background-color: #ff9800;
+      }
+      100% {
+        transform: scale(1);
+        background-color: #ffeb3b;
+      }
+    }
+
+    .step-nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 20px;
+      gap: 15px;
+    }
+
+    .current-cell {
+      background-color: #ff9800 !important;
+      color: white !important;
+      font-weight: bold;
+      animation: pulse 1s infinite;
+    }
+
+    .reference-cell {
+      background-color: #4caf50 !important;
+      color: white !important;
+    }
+
+    .current-coin {
+      animation: pulse 1s infinite;
+      background-color: #ff9800;
+      border-color: #f57c00;
+    }
+
+    .hidden-cell {
+      visibility: hidden;
+    }
+
+    .visible-cell {
+      visibility: visible;
+    }
+
+    .btn {
+      border-radius: 25px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .step-info {
+      background: rgba(255,255,255,0.9);
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .algorithm-explanation {
+      background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      border-left: 5px solid #2196f3;
+    }
+
+    .step-explanation {
+      background: rgba(255, 249, 196, 0.8);
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 10px;
+      border-left: 4px solid #ff9800;
+      font-size: 14px;
+      line-height: 1.5;
+    }

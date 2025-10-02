@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Programming Coin Change Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+   
+  </style>
+</head>
+<body>
+  <div class="container my-5">
+    <h1 id="t" class="text-center mb-5"> Dynamic Programming Coin Change Visualizer</h1>
+    
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card shadow">
+          <div class="card-body">
+            <h5 class="card-title text-center mb-4" style="font-weight: bolder; color: #007bff;">Input Parameters</h5>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="coins" class="form-label" style="color: black; font-weight: bold;">Enter coin denominations (comma-separated):</label>
+                <input type="text" class="form-control" id="coins" placeholder="e.g., 1, 2, 5" value="1, 2, 5">
+              </div>
+              <div class="col-md-6 mb-3">
+                <label for="amount" class="form-label" style="color:black; font-weight: bold;">Enter target amount:</label>
+                <input type="number" class="form-control" id="amount" placeholder="e.g., 11" value="11">
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-6 mb-2">
+                <button id="solve-btn" class="btn btn-primary w-100">Solve with DP</button>
+              </div>
+              <div class="col-md-6 mb-2">
+                <button id="clear-btn" class="btn btn-danger w-100">Clear</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4" id="results-section" style="display: none;">
+      <div class="col-md-12">
+        <div class="card shadow">
+          <div class="card-body">
+            <h5 class="card-title text-center" style="color:#007bff; font-weight:bolder;">Dynamic Programming Solution</h5>
+            <p id="dp-result" class="lead text-center"></p>
+            <div id="step-explanation" class="step-explanation" style="display: none;">
+              <div id="step-message"></div>
+            </div>
+            <div id="dp-matrix" class="table-responsive mt-3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4" id="visualization-section" style="display: none;">
+      <div class="col-md-12">
+        <div class="card shadow">
+          <div class="card-body">
+            <h5 class="card-title text-center" style="color: #ff9800; font-weight: bolder;">Solution Reconstruction</h5>
+            <div id="coin-picking"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-nav" id="step-nav" style="display: none;">
+      <button id="prev-btn" class="btn btn-secondary">Previous</button>
+      <div id="step-info" class="step-info">Step 0 of 0</div>
+      <button id="next-btn" class="btn btn-primary">Next</button>
+      <button id="auto-btn" class="btn btn-info">Auto Play</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
